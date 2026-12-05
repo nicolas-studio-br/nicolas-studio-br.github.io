@@ -45,3 +45,15 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **Nouvelle app : CellProb** (`/cellprob/`, 4 langues, 4 pages ; iPhone et iPad, iOS 17) : carte d'accueil, sitemap, textes d'après le code (aucune requête réseau, position uniquement pour centrer la carte). Statut « pas encore disponible » avec bouton de contact, à remplacer par le badge App Store à la publication.
 - **Visuels et vidéos** (depuis Marketing/05_Medias_entrants/Visuels_apps) : une image par page d'app (`assets/visual.jpg`), vidéo CivilSuite sur sa page, vidéo de présentation sur les 4 accueils.
 - **Instagram** : glyphe officiel (version dégradé, source Marketing/08_Comptes_Marque/Brand_Instagram) sur les 4 accueils.
+
+## Mise à jour générale du 05/12/2026
+- **Vinarium en ligne** (nom App Store : VinariumCavum, https://apps.apple.com/fr/app/vinariumcavum/id6837793539) : badge officiel App Store sur les 4 langues, bouton « demander la disponibilité » retiré. Plateformes alignées sur l'App Store : iPhone et iPad (les mentions Mac de l'accueil, de la confidentialité et de l'assistance sont retirées).
+- **ClimatStress (version US)** : badge App Store vers https://apps.apple.com/us/app/climatstress/id6830758396, mention « autres pays : pas encore disponible » avec lien de contact. Le nom des variantes hors US reste à indiquer quand il sera connu.
+- **CivilSuite et Promptarium** : Apple Vision ajouté aux plateformes et aux prérequis (visionOS 2 / visionOS 1, d'après la fiche App Store). Apple ne fournit pas de badge dédié à Vision : badges App Store et Mac App Store conservés.
+
+## Mise à jour du 05/12/2026 (11 h)
+- **Vinarium** : version macOS native indiquée « en cours de revue par Apple, pas encore disponible » (accueil et FAQ « version Mac » en 4 langues, y compris pages en/ et pt-br/). Aucun badge Mac tant qu'elle n'est pas publiée ; plateformes affichées inchangées : iPhone, iPad.
+- **ClimatStress** : la mention « Calorvium: Heat Stress » (nom hors États-Unis) figurait déjà sur les 4 accueils depuis le 27/11 ; le site garde le nom ClimatStress.
+- **6 apps en développement ajoutées** (dossier Programmation logiciels iOS), chacune en 4 langues × 4 pages (accueil, confidentialité, conditions, assistance), icône tirée du projet, bandeau Nicolas_Studio, carte sur les 4 accueils, sitemap (+96 URL) : `/aerobalance/`, `/kinetome/`, `/thresholdlab/`, `/ondecsi/` (OndeCSI Studio), `/bastion/`, `/soilphases/`. Statut « pas encore disponible » + bouton de demande ; aucun prix publié (non arrêtés). Bastion et SoilPhases reprennent les brouillons 04_Site du projet.
+- `/kinetome/privacy.html` et `/kinetome/terms.html` : redirections vers /kinetome/privacy/ et /terms/ (l'écran d'achat de l'app pointe vers ces adresses).
+- Textes rédigés d'après les README, fiches App Store et fichiers Info.plist des projets ; avertissements (non-dispositif médical, non-usage pour un vol, limites OndeCSI) à faire relire.
