@@ -68,3 +68,5 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 
 ## Vinarium Mac (06/12/2026)
 - **Vinarium Mac** publié : badge Mac App Store ajouté (accueils des 4 langues + pages en/ et pt-br/), plateformes iPhone, iPad, Mac (macOS 15), mentions « en revue » retirées, FAQ « version Mac » mise à jour, ligne Vinarium de la section App Store des 4 accueils et données structurées alignées.
+
+- 2026-12-06 — Kinetome : accueil et support ×4 langues refaits (modules actuels, prix 1,99/17,99/44,99 €, Mac en préparation, mention iCloud corrigée), pages privacy/terms régénérées (Scripts/gen_legal.py), legal.json publié (kinetome/legal.json) pour la mise à jour des textes dans l'app.

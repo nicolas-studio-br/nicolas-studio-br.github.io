@@ -1,0 +1,644 @@
+{
+ "version": "2026-12-06",
+ "contact": "nicolas_studio@proton.me",
+ "privacy": {
+  "en": {
+   "title": "Privacy policy",
+   "updated": "December 6, 2026",
+   "sections": [
+    {
+     "h": "Summary",
+     "p": [
+      "Kinetome has no account, no analytics, no advertising and no third-party tracking. The developer runs no server that receives your health data: your measurements, results and notes stay on your device.",
+      "A few features use Apple services (Apple Health, Apple Weather, Apple Maps, iCloud for your settings, the App Store). They are listed below with what each one receives."
+     ]
+    },
+    {
+     "h": "Who we are",
+     "p": [
+      "Kinetome is published by Nicolas_Studio. Contact for any privacy question: nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "What stays on your device",
+     "p": [
+      "Your tests, baselines, lab results, body measurements, training and nutrition entries, supplements, injuries, experiments, diary notes and settings are stored in the app's local database. It is protected by the device's file protection and excluded from device backups.",
+      "The widgets and Siri shortcuts read a small summary (such as the day's index value) that the app keeps in storage shared on the same device. Nothing is sent anywhere for this.",
+      "The names of the laboratories you type when importing a lab report are kept only on your device. They are never placed in iCloud."
+     ]
+    },
+    {
+     "h": "What leaves your device, and where it goes",
+     "p": [
+      "Apple Health: Kinetome reads the data you allow; it never sends it to the developer. Only if you turn it on in Settings, it writes the blood pressure readings, spirometry values, water, food and supplements you log.",
+      "Weather: if you allow location while using the app, your approximate location is sent to Apple Weather (WeatherKit) to get the local temperature, humidity and altitude. A copy is kept on your device for 30 minutes.",
+      "Maps: activity routes read from Apple Health are drawn on an Apple Maps view, so Apple's map service may receive the map area being displayed. When you search for a travel destination, the text you type is sent to Apple's map search to find its time zone.",
+      "iCloud (settings only): if you are signed in to iCloud, a few app settings are synchronised between your devices through iCloud key-value storage: units, language, appearance, enabled modules, nutrition equation, reminder times and the two choices about writing to Apple Health. No health data, measurement or note is placed in iCloud.",
+      "Purchases: subscriptions and the lifetime purchase are handled by Apple (App Store). The developer receives no payment details and no name.",
+      "Legal texts: when you open the privacy policy or the terms, the app may check this website for a newer version and download it. Your IP address is visible to the web host (GitHub Pages) as for any web request; nothing else is sent.",
+      "Links: scientific references open public web pages (for example PubMed) in a restricted browser only when you tap them. Those sites have their own policies."
+     ]
+    },
+    {
+     "h": "Permissions and why they are needed",
+     "p": [
+      "Apple Health (read): sleep, resting heart rate, HRV, wrist temperature, respiratory rate, oxygen saturation, blood pressure, workouts and their routes, effort scores, height, body fat, lean mass, waist and spirometry values, to show your trends, compute training load and estimate energy needs. Apple Health (write, optional): see above.",
+      "Location (while using the app): local weather only.",
+      "Bluetooth: connect to your heart-rate strap (and power meter) to record beat intervals and power.",
+      "Camera: scan a lab report. The image is read on your device and is not kept.",
+      "Notifications: supplement reminders are scheduled on your device; no notification server is involved."
+     ]
+    },
+    {
+     "h": "Lab reports and on-device intelligence",
+     "p": [
+      "Text recognition of lab reports (camera, photo or PDF) runs on your device. If your device supports Apple Intelligence, the app may use Apple's on-device language model to word explanations; this also runs on the device. Kinetome's indexes and estimates are descriptive, are compared with your own previous values and are not medical results."
+     ]
+    },
+    {
+     "h": "Exports and reports",
+     "p": [
+      "Exports are files that you create and place where you choose. They are encrypted (AES-256-GCM, key derived from your password with PBKDF2): without your password they cannot be read, and the developer cannot recover it. PDF reports are composed on your device and shared only where you send them."
+     ]
+    },
+    {
+     "h": "This website",
+     "p": [
+      "The website does not use cookies or analytics. It is hosted on GitHub Pages, which may process technical data such as your IP address according to GitHub's privacy statement."
+     ]
+    },
+    {
+     "h": "Retention and deletion",
+     "p": [
+      "Data stays on your device until you delete it in the app or delete the app. Backups made by your system may contain app data according to your settings; the app's database is excluded from backups. Settings stored in iCloud can be removed from your iCloud storage settings."
+     ]
+    },
+    {
+     "h": "Children",
+     "p": [
+      "Kinetome is not directed at children and the developer collects no data from anyone."
+     ]
+    },
+    {
+     "h": "Your rights",
+     "p": [
+      "Because the developer holds no personal data about you, there is nothing for us to access, correct or delete on our side. If you have a question under the GDPR, the LGPD or another privacy law, write to nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Changes",
+     "p": [
+      "If this policy changes, the date above changes. The app can fetch the newest version from the website; the copy in the app always works without a connection."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Politique de confidentialité",
+   "updated": "6 décembre 2026",
+   "sections": [
+    {
+     "h": "Résumé",
+     "p": [
+      "Kinetome n'a ni compte, ni outil d'analyse d'audience, ni publicité, ni suivi par des tiers. Le développeur ne gère aucun serveur qui recevrait vos données de santé : vos mesures, résultats et notes restent sur votre appareil.",
+      "Quelques fonctions utilisent des services Apple (Apple Santé, Météo d'Apple, Plans d'Apple, iCloud pour vos réglages, l'App Store). Ils sont listés ci-dessous avec ce que chacun reçoit."
+     ]
+    },
+    {
+     "h": "Qui nous sommes",
+     "p": [
+      "Kinetome est publiée par Nicolas_Studio. Contact pour toute question sur la vie privée : nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Ce qui reste sur votre appareil",
+     "p": [
+      "Vos tests, valeurs de référence, résultats de laboratoire, mesures corporelles, entrées d'entraînement et de nutrition, compléments, blessures, expériences, notes du carnet et réglages sont stockés dans la base de données locale de l'app. Elle est protégée par la protection des fichiers de l'appareil et exclue des sauvegardes de l'appareil.",
+      "Les widgets et les raccourcis Siri lisent un petit résumé (par exemple la valeur de l'indice du jour) que l'app conserve dans un espace partagé sur ce même appareil. Rien n'est envoyé ailleurs pour cela.",
+      "Les noms de laboratoires que vous saisissez à l'import d'un bilan sont conservés uniquement sur votre appareil. Ils ne sont jamais placés dans iCloud."
+     ]
+    },
+    {
+     "h": "Ce qui quitte votre appareil, et où cela va",
+     "p": [
+      "Apple Santé : Kinetome lit les données que vous autorisez ; elle ne les envoie jamais au développeur. Uniquement si vous l'activez dans les Réglages, elle écrit la tension, les valeurs de spirométrie, l'eau, les repas et les compléments que vous enregistrez.",
+      "Météo : si vous autorisez la localisation pendant l'utilisation, votre position approximative est envoyée à Météo d'Apple (WeatherKit) pour obtenir la température, l'humidité et l'altitude locales. Une copie est conservée 30 minutes sur votre appareil.",
+      "Plans : les parcours d'activité lus dans Apple Santé sont dessinés sur une carte Apple Plans ; le service cartographique d'Apple peut donc recevoir la zone affichée. Quand vous cherchez une destination de voyage, le texte saisi est envoyé à la recherche cartographique d'Apple pour en trouver le fuseau horaire.",
+      "iCloud (réglages uniquement) : si vous êtes connecté à iCloud, quelques réglages sont synchronisés entre vos appareils par le stockage clé-valeur d'iCloud : unités, langue, apparence, modules activés, équation de nutrition, heures de rappel et les deux choix d'écriture dans Apple Santé. Aucune donnée de santé, mesure ou note n'est placée dans iCloud.",
+      "Achats : les abonnements et l'achat à vie sont gérés par Apple (App Store). Le développeur ne reçoit ni moyen de paiement ni nom.",
+      "Textes légaux : à l'ouverture de la politique de confidentialité ou des conditions, l'app peut consulter ce site pour télécharger une version plus récente. Votre adresse IP est visible de l'hébergeur (GitHub Pages) comme pour toute requête web ; rien d'autre n'est envoyé.",
+      "Liens : les références scientifiques ouvrent des pages web publiques (par exemple PubMed) dans un navigateur restreint, uniquement quand vous les touchez. Ces sites ont leurs propres politiques."
+     ]
+    },
+    {
+     "h": "Autorisations et raisons",
+     "p": [
+      "Apple Santé (lecture) : sommeil, FC de repos, VFC, température du poignet, fréquence respiratoire, saturation en oxygène, tension, séances et leurs parcours, scores d'effort, taille, masse grasse, masse maigre, tour de taille et valeurs de spirométrie, pour afficher vos tendances, calculer la charge d'entraînement et estimer les besoins énergétiques. Apple Santé (écriture, facultative) : voir plus haut.",
+      "Localisation (pendant l'utilisation) : météo locale uniquement.",
+      "Bluetooth : connexion à votre ceinture cardiaque (et capteur de puissance) pour enregistrer les intervalles entre battements et la puissance.",
+      "Appareil photo : scanner un bilan de laboratoire. L'image est lue sur votre appareil et n'est pas conservée.",
+      "Notifications : les rappels de compléments sont programmés sur votre appareil ; aucun serveur de notifications n'intervient."
+     ]
+    },
+    {
+     "h": "Bilans et intelligence sur l'appareil",
+     "p": [
+      "La reconnaissance de texte des bilans (appareil photo, photo ou PDF) s'exécute sur votre appareil. Si votre appareil prend en charge Apple Intelligence, l'app peut utiliser le modèle de langage d'Apple sur l'appareil pour formuler des explications ; cela s'exécute aussi sur l'appareil. Les indices et estimations de Kinetome sont descriptifs, comparés à vos propres valeurs précédentes, et ne sont pas des résultats médicaux."
+     ]
+    },
+    {
+     "h": "Exports et rapports",
+     "p": [
+      "Les exports sont des fichiers que vous créez et placez où vous voulez. Ils sont chiffrés (AES-256-GCM, clé dérivée de votre mot de passe par PBKDF2) : sans votre mot de passe ils sont illisibles et le développeur ne peut pas le retrouver. Les rapports PDF sont composés sur votre appareil et partagés uniquement là où vous les envoyez."
+     ]
+    },
+    {
+     "h": "Ce site web",
+     "p": [
+      "Le site n'utilise ni cookies ni outil d'analyse d'audience. Il est hébergé par GitHub Pages, qui peut traiter des données techniques comme votre adresse IP selon sa propre politique de confidentialité."
+     ]
+    },
+    {
+     "h": "Conservation et suppression",
+     "p": [
+      "Les données restent sur votre appareil jusqu'à ce que vous les supprimiez dans l'app ou supprimiez l'app. Les sauvegardes faites par votre système peuvent contenir des données de l'app selon vos réglages ; la base de l'app est exclue des sauvegardes. Les réglages stockés dans iCloud peuvent être supprimés depuis les réglages de stockage iCloud."
+     ]
+    },
+    {
+     "h": "Enfants",
+     "p": [
+      "Kinetome ne s'adresse pas aux enfants et le développeur ne collecte de données de personne."
+     ]
+    },
+    {
+     "h": "Vos droits",
+     "p": [
+      "Comme le développeur ne détient aucune donnée personnelle vous concernant, il n'y a rien à consulter, corriger ou supprimer de notre côté. Pour toute question au titre du RGPD, de la LGPD ou d'une autre loi sur la vie privée, écrivez à nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Modifications",
+     "p": [
+      "Si cette politique change, la date ci-dessus change. L'app peut récupérer la version la plus récente sur le site ; la copie intégrée à l'app fonctionne toujours sans connexion."
+     ]
+    }
+   ]
+  },
+  "es": {
+   "title": "Política de privacidad",
+   "updated": "6 de diciembre de 2026",
+   "sections": [
+    {
+     "h": "Resumen",
+     "p": [
+      "Kinetome no tiene cuenta, ni analítica, ni publicidad, ni seguimiento de terceros. El desarrollador no gestiona ningún servidor que reciba sus datos de salud: sus mediciones, resultados y notas permanecen en su dispositivo.",
+      "Algunas funciones usan servicios de Apple (Salud, Tiempo de Apple, Mapas de Apple, iCloud para sus ajustes, App Store). Se detallan abajo con lo que recibe cada uno."
+     ]
+    },
+    {
+     "h": "Quiénes somos",
+     "p": [
+      "Kinetome es publicada por Nicolas_Studio. Contacto para cualquier duda sobre privacidad: nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Lo que permanece en su dispositivo",
+     "p": [
+      "Sus pruebas, valores de referencia, resultados de laboratorio, medidas corporales, registros de entrenamiento y nutrición, suplementos, lesiones, experimentos, notas del diario y ajustes se guardan en la base de datos local de la app. Está protegida por la protección de archivos del dispositivo y excluida de las copias de seguridad del dispositivo.",
+      "Los widgets y los atajos de Siri leen un pequeño resumen (por ejemplo, el valor del índice del día) que la app guarda en un espacio compartido en el mismo dispositivo. No se envía nada a ningún sitio por ello.",
+      "Los nombres de laboratorios que escribe al importar un informe se guardan solo en su dispositivo. Nunca se colocan en iCloud."
+     ]
+    },
+    {
+     "h": "Lo que sale de su dispositivo y adónde va",
+     "p": [
+      "Salud de Apple: Kinetome lee los datos que usted autoriza; nunca los envía al desarrollador. Solo si lo activa en Ajustes, escribe la presión arterial, los valores de espirometría, el agua, las comidas y los suplementos que registra.",
+      "Tiempo: si permite la ubicación mientras usa la app, su ubicación aproximada se envía a Tiempo de Apple (WeatherKit) para obtener temperatura, humedad y altitud locales. Se conserva una copia en su dispositivo durante 30 minutos.",
+      "Mapas: las rutas de actividad leídas de Salud se dibujan en una vista de Mapas de Apple, por lo que el servicio de mapas de Apple puede recibir la zona mostrada. Cuando busca un destino de viaje, el texto que escribe se envía a la búsqueda de mapas de Apple para encontrar su huso horario.",
+      "iCloud (solo ajustes): si ha iniciado sesión en iCloud, algunos ajustes se sincronizan entre sus dispositivos mediante el almacenamiento clave-valor de iCloud: unidades, idioma, apariencia, módulos activados, ecuación de nutrición, horas de recordatorio y las dos opciones de escritura en Salud. Ningún dato de salud, medición o nota se coloca en iCloud.",
+      "Compras: las suscripciones y la compra vitalicia las gestiona Apple (App Store). El desarrollador no recibe datos de pago ni su nombre.",
+      "Textos legales: al abrir la política de privacidad o las condiciones, la app puede consultar este sitio web y descargar una versión más reciente. El alojamiento web (GitHub Pages) ve su dirección IP como en cualquier solicitud web; no se envía nada más.",
+      "Enlaces: las referencias científicas abren páginas web públicas (por ejemplo PubMed) en un navegador restringido, solo cuando las toca. Esos sitios tienen sus propias políticas."
+     ]
+    },
+    {
+     "h": "Permisos y para qué sirven",
+     "p": [
+      "Salud (lectura): sueño, frecuencia cardíaca en reposo, VFC, temperatura de la muñeca, frecuencia respiratoria, saturación de oxígeno, presión arterial, entrenamientos y sus rutas, puntuaciones de esfuerzo, estatura, grasa corporal, masa magra, cintura y valores de espirometría, para mostrar sus tendencias, calcular la carga de entrenamiento y estimar las necesidades de energía. Salud (escritura, opcional): véase arriba.",
+      "Ubicación (mientras usa la app): solo el tiempo local.",
+      "Bluetooth: conectar su banda de frecuencia cardíaca (y medidor de potencia) para registrar intervalos entre latidos y potencia.",
+      "Cámara: escanear un informe de laboratorio. La imagen se lee en su dispositivo y no se conserva.",
+      "Notificaciones: los recordatorios de suplementos se programan en su dispositivo; no interviene ningún servidor de notificaciones."
+     ]
+    },
+    {
+     "h": "Informes de laboratorio e inteligencia en el dispositivo",
+     "p": [
+      "El reconocimiento de texto de los informes (cámara, foto o PDF) se ejecuta en su dispositivo. Si su dispositivo admite Apple Intelligence, la app puede usar el modelo de lenguaje de Apple en el dispositivo para redactar explicaciones; también se ejecuta en el dispositivo. Los índices y estimaciones de Kinetome son descriptivos, se comparan con sus propios valores anteriores y no son resultados médicos."
+     ]
+    },
+    {
+     "h": "Exportaciones e informes",
+     "p": [
+      "Las exportaciones son archivos que usted crea y coloca donde quiera. Están cifradas (AES-256-GCM, clave derivada de su contraseña con PBKDF2): sin su contraseña no se pueden leer y el desarrollador no puede recuperarla. Los informes PDF se componen en su dispositivo y se comparten solo donde usted los envíe."
+     ]
+    },
+    {
+     "h": "Este sitio web",
+     "p": [
+      "El sitio web no usa cookies ni analítica. Está alojado en GitHub Pages, que puede tratar datos técnicos como su dirección IP según su propia política de privacidad."
+     ]
+    },
+    {
+     "h": "Conservación y eliminación",
+     "p": [
+      "Los datos permanecen en su dispositivo hasta que los elimine en la app o elimine la app. Las copias de seguridad de su sistema pueden contener datos de la app según sus ajustes; la base de datos de la app está excluida de las copias. Los ajustes guardados en iCloud pueden eliminarse desde los ajustes de almacenamiento de iCloud."
+     ]
+    },
+    {
+     "h": "Menores",
+     "p": [
+      "Kinetome no está dirigida a menores y el desarrollador no recopila datos de nadie."
+     ]
+    },
+    {
+     "h": "Sus derechos",
+     "p": [
+      "Como el desarrollador no conserva datos personales suyos, no hay nada que acceder, rectificar o suprimir por nuestra parte. Para cualquier consulta bajo el RGPD, la LGPD u otra ley de privacidad, escriba a nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Cambios",
+     "p": [
+      "Si esta política cambia, la fecha de arriba cambia. La app puede obtener la versión más reciente del sitio web; la copia incluida en la app siempre funciona sin conexión."
+     ]
+    }
+   ]
+  },
+  "pt-BR": {
+   "title": "Política de privacidade",
+   "updated": "6 de dezembro de 2026",
+   "sections": [
+    {
+     "h": "Resumo",
+     "p": [
+      "O Kinetome não tem conta, nem análise de audiência, nem publicidade, nem rastreamento por terceiros. O desenvolvedor não opera nenhum servidor que receba seus dados de saúde: suas medições, resultados e anotações ficam no seu aparelho.",
+      "Algumas funções usam serviços da Apple (Saúde, Clima da Apple, Mapas da Apple, iCloud para os ajustes, App Store). Eles estão listados abaixo com o que cada um recebe."
+     ]
+    },
+    {
+     "h": "Quem somos",
+     "p": [
+      "O Kinetome é publicado por Nicolas_Studio. Contato para qualquer dúvida sobre privacidade: nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "O que fica no seu aparelho",
+     "p": [
+      "Seus testes, valores de referência, resultados de laboratório, medidas corporais, registros de treino e nutrição, suplementos, lesões, experimentos, anotações do diário e ajustes ficam no banco de dados local do app. Ele é protegido pela proteção de arquivos do aparelho e excluído dos backups do aparelho.",
+      "Os widgets e os atalhos da Siri leem um pequeno resumo (por exemplo, o valor do índice do dia) que o app guarda em um espaço compartilhado no mesmo aparelho. Nada é enviado a lugar nenhum por isso.",
+      "Os nomes de laboratórios digitados ao importar um exame ficam apenas no seu aparelho. Nunca são colocados no iCloud."
+     ]
+    },
+    {
+     "h": "O que sai do seu aparelho e para onde vai",
+     "p": [
+      "Apple Saúde: o Kinetome lê os dados que você autoriza; nunca os envia ao desenvolvedor. Somente se você ativar nos Ajustes, ele grava a pressão arterial, os valores de espirometria, a água, as refeições e os suplementos que você registra.",
+      "Clima: se você permitir a localização durante o uso, sua localização aproximada é enviada ao Clima da Apple (WeatherKit) para obter temperatura, umidade e altitude locais. Uma cópia fica no seu aparelho por 30 minutos.",
+      "Mapas: os trajetos de atividade lidos do Saúde são desenhados em uma visão do Mapas da Apple, então o serviço de mapas da Apple pode receber a área exibida. Quando você pesquisa um destino de viagem, o texto digitado é enviado à busca de mapas da Apple para encontrar o fuso horário.",
+      "iCloud (somente ajustes): se você estiver conectado ao iCloud, alguns ajustes são sincronizados entre seus aparelhos pelo armazenamento chave-valor do iCloud: unidades, idioma, aparência, módulos ativados, equação de nutrição, horários de lembrete e as duas escolhas de gravação no Saúde. Nenhum dado de saúde, medição ou anotação é colocado no iCloud.",
+      "Compras: as assinaturas e a compra vitalícia são gerenciadas pela Apple (App Store). O desenvolvedor não recebe dados de pagamento nem seu nome.",
+      "Textos legais: ao abrir a política de privacidade ou os termos, o app pode consultar este site e baixar uma versão mais recente. Seu endereço IP fica visível para a hospedagem (GitHub Pages) como em qualquer requisição web; nada mais é enviado.",
+      "Links: as referências científicas abrem páginas públicas (por exemplo, PubMed) em um navegador restrito, somente quando você toca nelas. Esses sites têm suas próprias políticas."
+     ]
+    },
+    {
+     "h": "Permissões e por que são necessárias",
+     "p": [
+      "Apple Saúde (leitura): sono, frequência cardíaca de repouso, VFC, temperatura do pulso, frequência respiratória, saturação de oxigênio, pressão arterial, treinos e seus trajetos, pontuações de esforço, altura, gordura corporal, massa magra, cintura e valores de espirometria, para mostrar suas tendências, calcular a carga de treino e estimar as necessidades de energia. Apple Saúde (gravação, opcional): veja acima.",
+      "Localização (durante o uso): somente o clima local.",
+      "Bluetooth: conectar sua cinta de frequência cardíaca (e medidor de potência) para registrar intervalos entre batimentos e potência.",
+      "Câmera: escanear um exame de laboratório. A imagem é lida no seu aparelho e não é guardada.",
+      "Notificações: os lembretes de suplementos são agendados no seu aparelho; nenhum servidor de notificações participa."
+     ]
+    },
+    {
+     "h": "Exames e inteligência no aparelho",
+     "p": [
+      "O reconhecimento de texto dos exames (câmera, foto ou PDF) roda no seu aparelho. Se o seu aparelho for compatível com o Apple Intelligence, o app pode usar o modelo de linguagem da Apple no aparelho para redigir explicações; isso também roda no aparelho. Os índices e estimativas do Kinetome são descritivos, comparados com os seus próprios valores anteriores, e não são resultados médicos."
+     ]
+    },
+    {
+     "h": "Exportações e relatórios",
+     "p": [
+      "As exportações são arquivos que você cria e coloca onde quiser. São criptografadas (AES-256-GCM, chave derivada da sua senha com PBKDF2): sem a senha não podem ser lidas e o desenvolvedor não pode recuperá-la. Os relatórios em PDF são compostos no seu aparelho e compartilhados somente para onde você os enviar."
+     ]
+    },
+    {
+     "h": "Este site",
+     "p": [
+      "O site não usa cookies nem análise de audiência. Ele é hospedado no GitHub Pages, que pode tratar dados técnicos como seu endereço IP conforme a própria política de privacidade."
+     ]
+    },
+    {
+     "h": "Retenção e exclusão",
+     "p": [
+      "Os dados ficam no seu aparelho até você excluí-los no app ou excluir o app. Os backups do seu sistema podem conter dados do app conforme seus ajustes; o banco de dados do app é excluído dos backups. Os ajustes guardados no iCloud podem ser removidos nos ajustes de armazenamento do iCloud."
+     ]
+    },
+    {
+     "h": "Crianças",
+     "p": [
+      "O Kinetome não é direcionado a crianças e o desenvolvedor não coleta dados de ninguém."
+     ]
+    },
+    {
+     "h": "Seus direitos",
+     "p": [
+      "Como o desenvolvedor não mantém dados pessoais seus, não há nada para acessar, corrigir ou excluir do nosso lado. Para qualquer dúvida sob a LGPD, o GDPR ou outra lei de privacidade, escreva para nicolas_studio@proton.me."
+     ]
+    },
+    {
+     "h": "Alterações",
+     "p": [
+      "Se esta política mudar, a data acima muda. O app pode buscar a versão mais recente no site; a cópia incluída no app sempre funciona sem conexão."
+     ]
+    }
+   ]
+  }
+ },
+ "terms": {
+  "en": {
+   "title": "Terms of use",
+   "updated": "December 6, 2026",
+   "sections": [
+    {
+     "h": "Licence",
+     "p": [
+      "Kinetome is licensed, not sold, to you by Nicolas_Studio for use on Apple devices that you own or control. Apple's standard Licensed Application End User License Agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies."
+     ]
+    },
+    {
+     "h": "Acceptable use",
+     "p": [
+      "Do not copy, modify, reverse engineer or redistribute the app except where the law allows it. Use it lawfully: you are responsible for the data you enter and for respecting the privacy and safety of the people concerned."
+     ]
+    },
+    {
+     "h": "Important notice",
+     "p": [
+      "Kinetome is an information and wellness tool, not a medical device. It does not diagnose, treat or prevent any condition. Its indexes and estimates (including the biological-age estimates, which are research estimates and not validated clinical results) describe your own trends and are not medical advice. Discuss your results with a health professional."
+     ]
+    },
+    {
+     "h": "Free trial, subscriptions and lifetime purchase",
+     "p": [
+      "Kinetome Pro is offered as a monthly subscription, an annual subscription and a one-time lifetime purchase. Reference prices in euros are 1.99 per month, 17.99 per year and 44.99 for the lifetime purchase; the price in your currency, with taxes, is shown by the App Store before you confirm and may vary by country.",
+      "New subscribers who are eligible receive a 3-day free trial. Payment is charged to your Apple Account at confirmation of purchase, or at the end of the free trial. Subscriptions renew automatically at the same price and period unless you cancel at least 24 hours before the end of the current period. You can manage or cancel in your Apple Account settings (Subscriptions). Any unused part of a free trial is forfeited when you purchase a subscription.",
+      "The lifetime purchase is paid once, is tied to your Apple Account and can be restored on your devices with the Restore button. Refunds are handled by Apple under its own rules."
+     ]
+    },
+    {
+     "h": "Without Pro: restricted mode",
+     "p": [
+      "When the free trial ends and there is no active subscription or lifetime purchase, the app switches to a restricted mode: your history, help, references, export and purchase management stay available; new measurements and entries are not."
+     ]
+    },
+    {
+     "h": "Your data and exports",
+     "p": [
+      "Your data is yours and stays on your device (see the privacy policy). You are responsible for keeping your export password: without it an encrypted export cannot be read."
+     ]
+    },
+    {
+     "h": "Legal texts and updates",
+     "p": [
+      "These terms and the privacy policy are included in the app so that they can be read offline. The app may download a newer version from the website; the version that applies is the most recent one."
+     ]
+    },
+    {
+     "h": "No warranty and liability",
+     "p": [
+      "To the extent permitted by law, Kinetome is provided \"as is\", without warranty of any kind. Nicolas_Studio is not liable for indirect or consequential losses, for the quality of the data you enter or for the use you make of the results."
+     ]
+    },
+    {
+     "h": "Consumer rights",
+     "p": [
+      "Nothing in these terms limits the mandatory rights that consumer-protection law of your country of residence gives you."
+     ]
+    },
+    {
+     "h": "Changes and contact",
+     "p": [
+      "These terms may be updated; the date above changes. Contact: nicolas_studio@proton.me."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Conditions d'utilisation",
+   "updated": "6 décembre 2026",
+   "sections": [
+    {
+     "h": "Licence",
+     "p": [
+      "Kinetome est concédée sous licence, et non vendue, par Nicolas_Studio pour un usage sur les appareils Apple que vous possédez ou contrôlez. Le contrat de licence utilisateur final standard d'Apple pour les apps sous licence (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique aussi."
+     ]
+    },
+    {
+     "h": "Usage acceptable",
+     "p": [
+      "Ne copiez pas, ne modifiez pas, ne désassemblez pas et ne redistribuez pas l'app, sauf dans les cas permis par la loi. Utilisez-la légalement : vous êtes responsable des données que vous saisissez et du respect de la vie privée et de la sécurité des personnes concernées."
+     ]
+    },
+    {
+     "h": "Avertissement important",
+     "p": [
+      "Kinetome est un outil d'information et de bien-être, pas un dispositif médical. Elle ne diagnostique, ne traite ni ne prévient aucune maladie. Ses indices et estimations (dont les estimations d'âge biologique, qui sont des estimations de recherche et non des résultats cliniques validés) décrivent vos propres tendances et ne constituent pas un avis médical. Parlez de vos résultats à un professionnel de santé."
+     ]
+    },
+    {
+     "h": "Essai gratuit, abonnements et achat à vie",
+     "p": [
+      "Kinetome Pro est proposée en abonnement mensuel, en abonnement annuel et en achat unique à vie. Les prix de référence en euros sont de 1,99 par mois, 17,99 par an et 44,99 pour l'achat à vie ; le prix dans votre devise, taxes comprises, est affiché par l'App Store avant que vous confirmiez et peut varier selon le pays.",
+      "Les nouveaux abonnés éligibles bénéficient d'un essai gratuit de 3 jours. Le paiement est débité sur votre compte Apple à la confirmation de l'achat, ou à la fin de l'essai gratuit. Les abonnements se renouvellent automatiquement au même prix et pour la même durée, sauf résiliation au moins 24 heures avant la fin de la période en cours. Vous pouvez gérer ou résilier dans les réglages de votre compte Apple (Abonnements). La part inutilisée d'un essai gratuit est perdue lorsque vous souscrivez un abonnement.",
+      "L'achat à vie se paie une seule fois, est lié à votre compte Apple et peut être restauré sur vos appareils avec le bouton Restaurer. Les remboursements sont traités par Apple selon ses propres règles."
+     ]
+    },
+    {
+     "h": "Sans Pro : mode restreint",
+     "p": [
+      "Quand l'essai gratuit se termine sans abonnement actif ni achat à vie, l'app passe en mode restreint : l'historique, l'aide, les références, l'export et la gestion des achats restent disponibles ; les nouvelles mesures et saisies ne le sont pas."
+     ]
+    },
+    {
+     "h": "Vos données et exports",
+     "p": [
+      "Vos données vous appartiennent et restent sur votre appareil (voir la politique de confidentialité). Vous êtes responsable de la conservation du mot de passe de vos exports : sans lui, un export chiffré est illisible."
+     ]
+    },
+    {
+     "h": "Textes légaux et mises à jour",
+     "p": [
+      "Ces conditions et la politique de confidentialité sont intégrées à l'app pour être lues hors connexion. L'app peut télécharger une version plus récente depuis le site ; la version applicable est la plus récente."
+     ]
+    },
+    {
+     "h": "Absence de garantie et responsabilité",
+     "p": [
+      "Dans la mesure permise par la loi, Kinetome est fournie « en l'état », sans garantie d'aucune sorte. Nicolas_Studio n'est pas responsable des pertes indirectes ou consécutives, de la qualité des données que vous saisissez ni de l'usage que vous faites des résultats."
+     ]
+    },
+    {
+     "h": "Droits des consommateurs",
+     "p": [
+      "Aucune stipulation de ces conditions ne limite les droits impératifs que la loi de protection des consommateurs de votre pays de résidence vous accorde."
+     ]
+    },
+    {
+     "h": "Modifications et contact",
+     "p": [
+      "Ces conditions peuvent être mises à jour ; la date ci-dessus change. Contact : nicolas_studio@proton.me."
+     ]
+    }
+   ]
+  },
+  "es": {
+   "title": "Condiciones de uso",
+   "updated": "6 de diciembre de 2026",
+   "sections": [
+    {
+     "h": "Licencia",
+     "p": [
+      "Kinetome se licencia, no se vende, por Nicolas_Studio para su uso en dispositivos Apple que usted posea o controle. También se aplica el contrato de licencia de usuario final estándar de Apple para aplicaciones con licencia (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)."
+     ]
+    },
+    {
+     "h": "Uso aceptable",
+     "p": [
+      "No copie, modifique, descompile ni redistribuya la app, salvo donde la ley lo permita. Úsela legalmente: usted es responsable de los datos que introduce y de respetar la privacidad y la seguridad de las personas afectadas."
+     ]
+    },
+    {
+     "h": "Aviso importante",
+     "p": [
+      "Kinetome es una herramienta de información y bienestar, no un producto sanitario. No diagnostica, trata ni previene ninguna enfermedad. Sus índices y estimaciones (incluidas las estimaciones de edad biológica, que son estimaciones de investigación y no resultados clínicos validados) describen sus propias tendencias y no son consejo médico. Comente sus resultados con un profesional de la salud."
+     ]
+    },
+    {
+     "h": "Prueba gratuita, suscripciones y compra vitalicia",
+     "p": [
+      "Kinetome Pro se ofrece como suscripción mensual, suscripción anual y compra única vitalicia. Los precios de referencia en euros son 1,99 al mes, 17,99 al año y 44,99 por la compra vitalicia; el precio en su moneda, con impuestos, lo muestra la App Store antes de que confirme y puede variar según el país.",
+      "Los nuevos suscriptores elegibles reciben una prueba gratuita de 3 días. El pago se carga a su cuenta de Apple al confirmar la compra o al terminar la prueba gratuita. Las suscripciones se renuevan automáticamente al mismo precio y por el mismo periodo salvo que cancele al menos 24 horas antes del final del periodo en curso. Puede gestionarlas o cancelarlas en los ajustes de su cuenta de Apple (Suscripciones). La parte no usada de una prueba gratuita se pierde al contratar una suscripción.",
+      "La compra vitalicia se paga una sola vez, está vinculada a su cuenta de Apple y puede restaurarse en sus dispositivos con el botón Restaurar. Los reembolsos los gestiona Apple según sus propias normas."
+     ]
+    },
+    {
+     "h": "Sin Pro: modo restringido",
+     "p": [
+      "Cuando termina la prueba gratuita sin suscripción activa ni compra vitalicia, la app pasa a un modo restringido: el historial, la ayuda, las referencias, la exportación y la gestión de compras siguen disponibles; las nuevas mediciones y registros no."
+     ]
+    },
+    {
+     "h": "Sus datos y exportaciones",
+     "p": [
+      "Sus datos son suyos y permanecen en su dispositivo (véase la política de privacidad). Usted es responsable de conservar la contraseña de sus exportaciones: sin ella, una exportación cifrada no se puede leer."
+     ]
+    },
+    {
+     "h": "Textos legales y actualizaciones",
+     "p": [
+      "Estas condiciones y la política de privacidad están incluidas en la app para poder leerse sin conexión. La app puede descargar una versión más reciente del sitio web; la versión aplicable es la más reciente."
+     ]
+    },
+    {
+     "h": "Sin garantía y responsabilidad",
+     "p": [
+      "En la medida permitida por la ley, Kinetome se ofrece «tal cual», sin garantía de ningún tipo. Nicolas_Studio no es responsable de pérdidas indirectas o consecuentes, de la calidad de los datos que usted introduce ni del uso que haga de los resultados."
+     ]
+    },
+    {
+     "h": "Derechos de los consumidores",
+     "p": [
+      "Nada en estas condiciones limita los derechos imperativos que la ley de protección de los consumidores de su país de residencia le otorga."
+     ]
+    },
+    {
+     "h": "Cambios y contacto",
+     "p": [
+      "Estas condiciones pueden actualizarse; la fecha de arriba cambia. Contacto: nicolas_studio@proton.me."
+     ]
+    }
+   ]
+  },
+  "pt-BR": {
+   "title": "Termos de uso",
+   "updated": "6 de dezembro de 2026",
+   "sections": [
+    {
+     "h": "Licença",
+     "p": [
+      "O Kinetome é licenciado, não vendido, por Nicolas_Studio para uso em aparelhos Apple que você possua ou controle. O contrato de licença de usuário final padrão da Apple para apps licenciados (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) também se aplica."
+     ]
+    },
+    {
+     "h": "Uso aceitável",
+     "p": [
+      "Não copie, modifique, faça engenharia reversa nem redistribua o app, exceto quando a lei permitir. Use-o legalmente: você é responsável pelos dados que insere e por respeitar a privacidade e a segurança das pessoas envolvidas."
+     ]
+    },
+    {
+     "h": "Aviso importante",
+     "p": [
+      "O Kinetome é uma ferramenta de informação e bem-estar, não um dispositivo médico. Ele não diagnostica, trata nem previne nenhuma condição. Seus índices e estimativas (incluindo as estimativas de idade biológica, que são estimativas de pesquisa e não resultados clínicos validados) descrevem as suas próprias tendências e não são aconselhamento médico. Converse sobre seus resultados com um profissional de saúde."
+     ]
+    },
+    {
+     "h": "Teste gratuito, assinaturas e compra vitalícia",
+     "p": [
+      "O Kinetome Pro é oferecido como assinatura mensal, assinatura anual e compra única vitalícia. Os preços de referência em euros são 1,99 por mês, 17,99 por ano e 44,99 pela compra vitalícia; o preço na sua moeda, com impostos, é exibido pela App Store antes da confirmação e pode variar por país.",
+      "Novos assinantes elegíveis recebem um teste gratuito de 3 dias. O pagamento é cobrado na sua conta Apple na confirmação da compra ou no fim do teste gratuito. As assinaturas são renovadas automaticamente pelo mesmo preço e período, a menos que você cancele pelo menos 24 horas antes do fim do período atual. Você pode gerenciar ou cancelar nos ajustes da sua conta Apple (Assinaturas). A parte não usada de um teste gratuito é perdida ao contratar uma assinatura.",
+      "A compra vitalícia é paga uma única vez, fica vinculada à sua conta Apple e pode ser restaurada nos seus aparelhos com o botão Restaurar. Os reembolsos são tratados pela Apple segundo as próprias regras."
+     ]
+    },
+    {
+     "h": "Sem Pro: modo restrito",
+     "p": [
+      "Quando o teste gratuito termina sem assinatura ativa nem compra vitalícia, o app passa a um modo restrito: histórico, ajuda, referências, exportação e gerenciamento de compras continuam disponíveis; novas medições e registros não."
+     ]
+    },
+    {
+     "h": "Seus dados e exportações",
+     "p": [
+      "Seus dados são seus e ficam no seu aparelho (veja a política de privacidade). Você é responsável por guardar a senha das suas exportações: sem ela, uma exportação criptografada não pode ser lida."
+     ]
+    },
+    {
+     "h": "Textos legais e atualizações",
+     "p": [
+      "Estes termos e a política de privacidade estão incluídos no app para serem lidos offline. O app pode baixar uma versão mais recente do site; a versão aplicável é a mais recente."
+     ]
+    },
+    {
+     "h": "Sem garantia e responsabilidade",
+     "p": [
+      "Na medida permitida por lei, o Kinetome é fornecido \"como está\", sem garantia de qualquer tipo. Nicolas_Studio não é responsável por perdas indiretas ou consequentes, pela qualidade dos dados que você insere nem pelo uso que você faz dos resultados."
+     ]
+    },
+    {
+     "h": "Direitos do consumidor",
+     "p": [
+      "Nada nestes termos limita os direitos obrigatórios que a lei de defesa do consumidor do seu país de residência lhe confere."
+     ]
+    },
+    {
+     "h": "Alterações e contato",
+     "p": [
+      "Estes termos podem ser atualizados; a data acima muda. Contato: nicolas_studio@proton.me."
+     ]
+    }
+   ]
+  }
+ }
+}
