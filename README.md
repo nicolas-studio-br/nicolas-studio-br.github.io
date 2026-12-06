@@ -57,3 +57,14 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **6 apps en développement ajoutées** (dossier Programmation logiciels iOS), chacune en 4 langues × 4 pages (accueil, confidentialité, conditions, assistance), icône tirée du projet, bandeau Nicolas_Studio, carte sur les 4 accueils, sitemap (+96 URL) : `/aerobalance/`, `/kinetome/`, `/thresholdlab/`, `/ondecsi/` (OndeCSI Studio), `/bastion/`, `/soilphases/`. Statut « pas encore disponible » + bouton de demande ; aucun prix publié (non arrêtés). Bastion et SoilPhases reprennent les brouillons 04_Site du projet.
 - `/kinetome/privacy.html` et `/kinetome/terms.html` : redirections vers /kinetome/privacy/ et /terms/ (l'écran d'achat de l'app pointe vers ces adresses).
 - Textes rédigés d'après les README, fiches App Store et fichiers Info.plist des projets ; avertissements (non-dispositif médical, non-usage pour un vol, limites OndeCSI) à faire relire.
+
+## Mise à jour approfondie du 06/12/2026
+- **Apps publiées sur l’App Store** : SiteReport (ex-SiteNotes, URL `/sitenotes/` inchangée ; https://apps.apple.com/fr/app/sitereport-notes-de-chantier/id6834848735) et SolTrace (https://apps.apple.com/fr/app/soltrace/id6837360318). Badges officiels **App Store** et **Mac App Store** avec lien sur les deux (4 langues), bouton « demander la disponibilité » retiré, paiement unique de 0,99 € en France indiqué, Apple Vision ajouté aux plateformes de SiteReport (visionOS 2).
+- **Accueils (4 langues)** : nouvelle section « Disponibles sur l’App Store » (CivilSuite, Promptarium, SiteReport, SolTrace, Vinarium, ClimatStress US) avec icône, plateformes, prix et badges officiels ; cartes des apps publiées en tête, étiquette « Sur l’App Store » ou « Pas encore disponible » sur chaque carte ; données structurées Organization.
+- **Pages d’apps publiées** (CivilSuite, Promptarium, SiteReport, SolTrace, Vinarium) : données structurées SoftwareApplication (prix, plateformes, lien d’installation).
+- Vinarium : plateformes inchangées (iPhone, iPad) ; la version macOS native reste « en cours de revue ».
+- Correction : « Su kit » → « Tu kit » (Bastion, ES). Sitemap : `lastmod` sur les pages modifiées.
+- Aucune URL existante modifiée.
+
+## Vinarium Mac (06/12/2026)
+- **Vinarium Mac** publié : badge Mac App Store ajouté (accueils des 4 langues + pages en/ et pt-br/), plateformes iPhone, iPad, Mac (macOS 15), mentions « en revue » retirées, FAQ « version Mac » mise à jour, ligne Vinarium de la section App Store des 4 accueils et données structurées alignées.
