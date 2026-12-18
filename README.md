@@ -70,3 +70,8 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **Vinarium Mac** publié : badge Mac App Store ajouté (accueils des 4 langues + pages en/ et pt-br/), plateformes iPhone, iPad, Mac (macOS 15), mentions « en revue » retirées, FAQ « version Mac » mise à jour, ligne Vinarium de la section App Store des 4 accueils et données structurées alignées.
 
 - 2026-12-06 — Kinetome : accueil et support ×4 langues refaits (modules actuels, prix 1,99/17,99/44,99 €, Mac en préparation, mention iCloud corrigée), pages privacy/terms régénérées (Scripts/gen_legal.py), legal.json publié (kinetome/legal.json) pour la mise à jour des textes dans l'app.
+
+## Mise à jour du 18/12/2026
+- **Calorvium** (ClimatStress hors États-Unis) validé par Apple : https://apps.apple.com/fr/app/calorviumstress-thermique/id6831623223 (iPhone, Apple Watch). Pages ClimatStress (4 langues) : deux blocs de badges officiels, « États-Unis » (ClimatStress) et « Autres pays » (Calorvium) ; mention « pas encore disponible » retirée. La ligne ClimatStress de la section App Store des accueils porte les deux badges.
+- **Nouveau : WristStress** (`/wriststress/`, 4 langues, page d’accueil seule, sans pages Confidentialité/Conditions/Assistance car aucune donnée n’est collectée) : capteur de poignet Bluetooth « en développement, pas en vente », sans prix ni date ni chiffre de performance, intégration annoncée avec ClimatStress/Calorvium et Kinetome, illustrations conceptuelles issues de ClimatStress/05_Design/Images pour WristStress, bouton « Me tenir informé » (e-mail prérempli). Carte ajoutée aux 4 accueils, 4 URL au sitemap.
+- Sitemap : `lastmod` mis à jour (accueils, ClimatStress, WristStress). Aucune URL existante modifiée.
