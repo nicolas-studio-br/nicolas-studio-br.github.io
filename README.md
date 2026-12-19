@@ -75,3 +75,11 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **Calorvium** (ClimatStress hors États-Unis) validé par Apple : https://apps.apple.com/fr/app/calorviumstress-thermique/id6831623223 (iPhone, Apple Watch). Pages ClimatStress (4 langues) : deux blocs de badges officiels, « États-Unis » (ClimatStress) et « Autres pays » (Calorvium) ; mention « pas encore disponible » retirée. La ligne ClimatStress de la section App Store des accueils porte les deux badges.
 - **Nouveau : WristStress** (`/wriststress/`, 4 langues, page d’accueil seule, sans pages Confidentialité/Conditions/Assistance car aucune donnée n’est collectée) : capteur de poignet Bluetooth « en développement, pas en vente », sans prix ni date ni chiffre de performance, intégration annoncée avec ClimatStress/Calorvium et Kinetome, illustrations conceptuelles issues de ClimatStress/05_Design/Images pour WristStress, bouton « Me tenir informé » (e-mail prérempli). Carte ajoutée aux 4 accueils, 4 URL au sitemap.
 - Sitemap : `lastmod` mis à jour (accueils, ClimatStress, WristStress). Aucune URL existante modifiée.
+
+
+## Mise à jour du 19/12/2026
+- **LinkShelf devient Bibli-Web** dans toutes les pages de l’app (accueil, confidentialité, conditions, assistance, 4 langues) et sur les cartes d’accueil. Le dossier `/linkshelf/` et les adresses des pages restent inchangés.
+- **Modèle économique** : app gratuite au téléchargement, 3 jours gratuits, puis achat intégré unique. Les mentions « Pro à achat unique » et « bibliothèque gratuite » sont retirées des 16 pages.
+- **Conditions** : section « Achat et essai gratuit » ajoutée (achat unique). **Confidentialité** : achats gérés par Apple, sans donnée de paiement reçue.
+- **Fonctions** mentionnées : recherche par le sens hors ligne, Spotlight, écoute des articles archivés, éléments oubliés et doublons, suggestions d’étiquettes.
+- Inchangés : statut « pas encore disponible sur l’App Store », sitemap (aucune URL ajoutée ou supprimée).
