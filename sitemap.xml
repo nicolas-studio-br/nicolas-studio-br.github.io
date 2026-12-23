@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nicolas-studio-br.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/fr/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/es/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/pt/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/sitenotes/</loc>
@@ -226,19 +226,19 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/soltrace/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/soltrace/fr/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/soltrace/es/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/soltrace/pt/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/soltrace/privacy/</loc>
@@ -629,51 +629,63 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/privacy/</loc>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/support/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/fr/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/fr/privacy/</loc>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/fr/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/fr/support/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/es/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/es/privacy/</loc>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/es/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/es/support/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/pt/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/pt/privacy/</loc>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/pt/terms/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/vinarium/pt/support/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/avocatdudimanche/</loc>
@@ -725,6 +737,7 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/privacy/</loc>
@@ -737,6 +750,7 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/fr/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/fr/privacy/</loc>
@@ -749,6 +763,7 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/es/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/es/privacy/</loc>
@@ -761,6 +776,7 @@
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/pt/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://nicolas-studio-br.github.io/linkshelf/pt/privacy/</loc>

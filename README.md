@@ -79,7 +79,19 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 
 ## Mise à jour du 19/12/2026
 - **LinkShelf devient Bibli-Web** dans toutes les pages de l’app (accueil, confidentialité, conditions, assistance, 4 langues) et sur les cartes d’accueil. Le dossier `/linkshelf/` et les adresses des pages restent inchangés.
-- **Modèle économique** : app gratuite au téléchargement, 3 jours gratuits, puis achat intégré unique. Les mentions « Pro à achat unique » et « bibliothèque gratuite » sont retirées des 16 pages.
-- **Conditions** : section « Achat et essai gratuit » ajoutée (achat unique). **Confidentialité** : achats gérés par Apple, sans donnée de paiement reçue.
+- **Modèle économique** : app gratuite, 5 éléments gratuits, puis achat intégré unique (Bibli-Web Pro). Aucun essai.
+- **Conditions** : section « Achat » (achat unique, palier gratuit de 5 éléments). **Confidentialité** : achats gérés par Apple, sans donnée de paiement reçue.
 - **Fonctions** mentionnées : recherche par le sens hors ligne, Spotlight, écoute des articles archivés, éléments oubliés et doublons, suggestions d’étiquettes.
 - Inchangés : statut « pas encore disponible sur l’App Store », sitemap (aucune URL ajoutée ou supprimée).
+
+## Mise à jour du 20/12/2026 (modèle freemium)
+
+- Bibli-Web : app gratuite (lecture, recherche, lecture hors ligne, export sans limite, 5 éléments enregistrés), puis achat intégré unique Bibli-Web Pro. Aucun essai de 3 jours.
+- Accueil, conditions et assistance mis à jour dans les 4 langues (`/linkshelf/`, `/linkshelf/fr/`, `/es/`, `/pt/`).
+- Confidentialité : inchangée (vérificateur de liens confirmé dans les réglages de l'app).
+
+## Mise à jour du 22/12/2026
+- **Vinarium 0.0.3** : interface en 4 langues (FR/EN/ES/PT), 6 cartes de nouvelles fonctions (scan en série, dégustations et achats, idées de plats et température, statistiques, widgets et Siri, Excel et partage), nouveau modèle gratuit (5 bouteilles) + achat unique sans prix affiché ; FAQ d'assistance et conditions alignées.
+- **SolTrace 1.0.2** : 6 cartes de nouveautés (iPhone Duo, widgets et écran verrouillé, saisons, panneaux solaires, RA enrichie, rapport PDF/hors ligne/effacement).
+- **Bibli-Web (ex-LinkShelf)** : plateformes à la sortie = iPhone, iPad, Mac, Apple Watch (Apple Vision retiré). Pas de badge App Store tant que le lien n'est pas fourni (page encore « pas encore disponible »).
+- Accueils : ligne Vinarium (modèle gratuit) ; sitemap lastmod. Aucune URL existante modifiée.
