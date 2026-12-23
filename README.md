@@ -95,3 +95,9 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **SolTrace 1.0.2** : 6 cartes de nouveautés (iPhone Duo, widgets et écran verrouillé, saisons, panneaux solaires, RA enrichie, rapport PDF/hors ligne/effacement).
 - **Bibli-Web (ex-LinkShelf)** : plateformes à la sortie = iPhone, iPad, Mac, Apple Watch (Apple Vision retiré). Pas de badge App Store tant que le lien n'est pas fourni (page encore « pas encore disponible »).
 - Accueils : ligne Vinarium (modèle gratuit) ; sitemap lastmod. Aucune URL existante modifiée.
+
+## Mise à jour du 23/12/2026
+- **Promptarium 1.2.0** : 7 cartes de nouveautés ; pages Confidentialité, Conditions et Assistance (4 langues) reprises des textes livrés avec l'app (`01_Source/Promptarium_1.2.0_b14/Site`), qui ouvre directement ces URL. Contact de ces pages : promptarium@proton.me.
+- **SolTrace 1.0.2 (b9)** : saisons au curseur, globe 3D, maison 3D pour les panneaux ; Confidentialité : Open-Meteo remplacé par les services réels (WeatherKit, Apple Plans, Nominatim, Terrain Tiles/AWS).
+- **Vinarium 0.0.3** : Confidentialité : date d'essai dans le trousseau (plus dans le stockage clé-valeur iCloud).
+- **Bibli-Web** : mise à jour technique ; Conditions : phrase contradictoire avec la version gratuite retirée.
