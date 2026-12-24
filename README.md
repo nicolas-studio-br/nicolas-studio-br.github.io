@@ -101,3 +101,8 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **SolTrace 1.0.2 (b9)** : saisons au curseur, globe 3D, maison 3D pour les panneaux ; Confidentialité : Open-Meteo remplacé par les services réels (WeatherKit, Apple Plans, Nominatim, Terrain Tiles/AWS).
 - **Vinarium 0.0.3** : Confidentialité : date d'essai dans le trousseau (plus dans le stockage clé-valeur iCloud).
 - **Bibli-Web** : mise à jour technique ; Conditions : phrase contradictoire avec la version gratuite retirée.
+
+## Mise à jour du 24/12/2026 (Buildfolio 0.2.0)
+- **Buildfolio** (4 langues, 4 pages) : l'app devient un journal de projets. Accueil réécrit (notes, dossiers liés, bilans, iPhone Duo, Mac, Pro), FAQ complétée, conditions : achat unique Pro et assistants distants.
+- **Confidentialité réécrite** : iCloud privé, dossiers liés, Private Cloud Compute, Claude et Gemini avec la clé de la personne, Trousseau, Face ID, rappels. À relire avant publication.
+- Cartes des 4 accueils et sitemap à jour. Statut inchangé : « pas encore disponible ». Aucune URL modifiée.
