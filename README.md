@@ -102,7 +102,8 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **Vinarium 0.0.3** : Confidentialité : date d'essai dans le trousseau (plus dans le stockage clé-valeur iCloud).
 - **Bibli-Web** : mise à jour technique ; Conditions : phrase contradictoire avec la version gratuite retirée.
 
-## Mise à jour du 24/12/2026 (Buildfolio 0.2.0)
-- **Buildfolio** (4 langues, 4 pages) : l'app devient un journal de projets. Accueil réécrit (notes, dossiers liés, bilans, iPhone Duo, Mac, Pro), FAQ complétée, conditions : achat unique Pro et assistants distants.
-- **Confidentialité réécrite** : iCloud privé, dossiers liés, Private Cloud Compute, Claude et Gemini avec la clé de la personne, Trousseau, Face ID, rappels. À relire avant publication.
-- Cartes des 4 accueils et sitemap à jour. Statut inchangé : « pas encore disponible ». Aucune URL modifiée.
+## Mise à jour du 25/12/2026
+- **CivilSuite 2.0.0** : cartes, tarifs, prérequis, Apple Watch, bandeau ; Confidentialité, Conditions, Assistance reprises de `site_a_publier` (4 langues) ; aides PDF dans `civilsuite/help/`.
+- **SiteReport 1.0.2** : 8 cartes, Apple Watch, bandeau + 2 vidéos marquées « illustration » ; Confidentialité et Assistance (sauvegarde chiffrable). La synchronisation iCloud (après 1.0.2) n'est pas annoncée.
+- **Calorvium 1.1.2** : 3 cartes. **Talistag 1.1.0** et **Buildfolio 0.2.0** : pages « pas encore disponible » mises à jour.
+- Icône SiteReport remplacée par la nouvelle (1.0.2).
