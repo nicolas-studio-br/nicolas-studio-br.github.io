@@ -107,3 +107,9 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - **SiteReport 1.0.2** : 8 cartes, Apple Watch, bandeau + 2 vidéos marquées « illustration » ; Confidentialité et Assistance (sauvegarde chiffrable). La synchronisation iCloud (après 1.0.2) n'est pas annoncée.
 - **Calorvium 1.1.2** : 3 cartes. **Talistag 1.1.0** et **Buildfolio 0.2.0** : pages « pas encore disponible » mises à jour.
 - Icône SiteReport remplacée par la nouvelle (1.0.2).
+
+## Mise à jour du 26/12/2026
+- WristWind Lab : publiée (badge App Store, section « Disponibles » des 4 accueils).
+- CivilSuite : aperçu vidéo et captures réelles 2.0.0 (remplacent l’ancienne vidéo).
+- ClimatStress : captures réelles Calorvium 1.1.2.
+- SiteReport 1.0.2 build 6 : synchronisation iCloud facultative (accueil, Confidentialité, Assistance, 4 langues).
