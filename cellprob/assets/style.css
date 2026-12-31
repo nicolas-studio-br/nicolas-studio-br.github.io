@@ -5,6 +5,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,
 a{color:var(--accent)}
 .wrap{max-width:860px;margin:0 auto;padding:0 22px}
 header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px 0}
+header.top nav{display:flex;flex-wrap:wrap;gap:6px 16px}header.top nav a{margin-left:0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;font-size:20px}
 .brand img{width:34px;height:34px;border-radius:8px}
 nav a{margin-left:16px;text-decoration:none;color:var(--ink);font-size:15px}
@@ -42,7 +43,11 @@ code,sub{font-size:.85em}
 .crumb a.studio img{width:40px;height:40px;border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.28)}
 .crumb a.studio:hover,.crumb a.studio:focus-visible{background:var(--card);color:var(--ink);text-decoration:none}
 .media{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:26px 0}
-.vis{margin:0;flex:0 1 360px}
+.vis{margin:0;flex:1 1 240px;max-width:360px}
 .vis img,.vis video{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.28);background:#0d1211}
 .vis figcaption{margin-top:8px;text-align:center}
 .igi{width:22px;height:22px;border-radius:5px}
+.intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:34px 0 0}
+.intro article{background:#0e151c;color:#fff;border-radius:22px;overflow:hidden}
+.intro img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.intro h2{font-size:21px;line-height:1.2;margin:4px 0 8px;padding:0 18px}.intro p{margin:0;padding:0 18px 20px;color:#c9d1d8;font-size:16px}
