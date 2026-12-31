@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["66B46V8Q2U.com.nicolasstudio.talistag"],
+        "components": [
+          { "/": "/talistag/t/*", "comment": "Tags Talistag : ouverture directe de l'app (Universal Link)" }
+        ]
+      }
+    ]
+  }
+}
