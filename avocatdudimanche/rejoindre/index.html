@@ -43,13 +43,61 @@
     </ol>
     <p class="muted">É preciso estar conectado ao iCloud no aparelho.</p>
   </section>
+
+  <section lang="en">
+    <p><strong>You’ve been invited to a hearing.</strong> To join, you need the app on iPhone, iPad or Mac.</p>
+    <p id="soon-en" class="muted">The download link will be available here once the app is published.</p>
+    <p><a id="store-en" class="btn" href="#" hidden>Download the app</a></p>
+    <ol>
+      <li>Install the app.</li>
+      <li>Go back to the invitation message and open the link again.</li>
+      <li>Enter your name and join the room.</li>
+    </ol>
+    <p class="muted">You need to be signed in to iCloud on the device.</p>
+  </section>
+
+  <section lang="es">
+    <p><strong>Te han invitado a una audiencia.</strong> Para unirte necesitas la app en iPhone, iPad o Mac.</p>
+    <p id="soon-es" class="muted">El enlace de descarga estará disponible aquí en cuanto se publique la app.</p>
+    <p><a id="store-es" class="btn" href="#" hidden>Descargar la app</a></p>
+    <ol>
+      <li>Instala la app.</li>
+      <li>Vuelve al mensaje de invitación y abre de nuevo el enlace.</li>
+      <li>Escribe tu nombre y entra en la sala.</li>
+    </ol>
+    <p class="muted">Debes haber iniciado sesión en iCloud en el dispositivo.</p>
+  </section>
+
+  <section lang="de">
+    <p><strong>Sie sind zu einer Verhandlung eingeladen.</strong> Zum Teilnehmen benötigen Sie die App auf iPhone, iPad oder Mac.</p>
+    <p id="soon-de" class="muted">Der Download-Link erscheint hier, sobald die App veröffentlicht ist.</p>
+    <p><a id="store-de" class="btn" href="#" hidden>App laden</a></p>
+    <ol>
+      <li>Installieren Sie die App.</li>
+      <li>Öffnen Sie den Link in der Einladung erneut.</li>
+      <li>Geben Sie Ihren Namen ein und treten Sie dem Saal bei.</li>
+    </ol>
+    <p class="muted">Auf dem Gerät müssen Sie bei iCloud angemeldet sein.</p>
+  </section>
+
+  <section lang="it">
+    <p><strong>Hai ricevuto un invito a un’udienza.</strong> Per partecipare serve l’app su iPhone, iPad o Mac.</p>
+    <p id="soon-it" class="muted">Il link per il download sarà disponibile qui appena l’app sarà pubblicata.</p>
+    <p><a id="store-it" class="btn" href="#" hidden>Scarica l’app</a></p>
+    <ol>
+      <li>Installa l’app.</li>
+      <li>Torna al messaggio di invito e riapri il link.</li>
+      <li>Inserisci il tuo nome ed entra nella sala.</li>
+    </ol>
+    <p class="muted">Devi aver effettuato l’accesso a iCloud sul dispositivo.</p>
+  </section>
 </main>
 <script>
   // À renseigner quand le lien existe (App Store, ou lien public TestFlight). Laisser vide d'ici là.
   const APP_DOWNLOAD_URL = "";
   if (APP_DOWNLOAD_URL) {
-    for (const id of ["store", "store-pt"]) { const a = document.getElementById(id); a.href = APP_DOWNLOAD_URL; a.hidden = false; }
-    for (const id of ["soon", "soon-pt"]) document.getElementById(id).hidden = true;
+    for (const id of ["store", "store-pt", "store-en", "store-es", "store-de", "store-it"]) { const a = document.getElementById(id); a.href = APP_DOWNLOAD_URL; a.hidden = false; }
+    for (const id of ["soon", "soon-pt", "soon-en", "soon-es", "soon-de", "soon-it"]) document.getElementById(id).hidden = true;
   }
 </script>
 </body>

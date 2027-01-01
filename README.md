@@ -115,3 +115,6 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 - WristStress : nom, « A venir », icône et deux images conceptuelles (4 langues).
 - ClimatStress : contenu basé sur Calorvium 1.1.1 (cartes, confidentialité, assistance) ; captures retirées.
 - Talistag, OndeCSI, Portulan, CellProb : nouveautés ajoutées d’après les notes de version du dossier de développement.
+
+## Avocat du Dimanche : mise à jour du 01/01/2027
+Fiche, Confidentialité et Assistance alignées sur la version 0.0.1 (6 langues, Apple Vision Pro, captures de démonstration, dictée, jeu à proximité, traduction). Page « rejoindre » en 6 langues. Toujours « pas encore disponible ». Packs payants non mentionnés (produits non créés).
