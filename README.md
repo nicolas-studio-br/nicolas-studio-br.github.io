@@ -73,8 +73,7 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 
 ## Mise à jour du 18/12/2026
 - **Calorvium** (ClimatStress hors États-Unis) validé par Apple : https://apps.apple.com/fr/app/calorviumstress-thermique/id6831623223 (iPhone, Apple Watch). Pages ClimatStress (4 langues) : deux blocs de badges officiels, « États-Unis » (ClimatStress) et « Autres pays » (Calorvium) ; mention « pas encore disponible » retirée. La ligne ClimatStress de la section App Store des accueils porte les deux badges.
-- **Nouveau : WristStress** (`/wriststress/`, 4 langues, page d’accueil seule, sans pages Confidentialité/Conditions/Assistance car aucune donnée n’est collectée) : capteur de poignet Bluetooth « en développement, pas en vente », sans prix ni date ni chiffre de performance, intégration annoncée avec ClimatStress/Calorvium et Kinetome, illustrations conceptuelles issues de ClimatStress/05_Design/Images pour WristStress, bouton « Me tenir informé » (e-mail prérempli). Carte ajoutée aux 4 accueils, 4 URL au sitemap.
-- Sitemap : `lastmod` mis à jour (accueils, ClimatStress, WristStress). Aucune URL existante modifiée.
+- Sitemap : `lastmod` mis à jour (accueils, ClimatStress). Aucune URL existante modifiée.
 
 
 ## Mise à jour du 19/12/2026
@@ -105,11 +104,14 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 ## Mise à jour du 25/12/2026
 - **CivilSuite 2.0.0** : cartes, tarifs, prérequis, Apple Watch, bandeau ; Confidentialité, Conditions, Assistance reprises de `site_a_publier` (4 langues) ; aides PDF dans `civilsuite/help/`.
 - **SiteReport 1.0.2** : 8 cartes, Apple Watch, bandeau + 2 vidéos marquées « illustration » ; Confidentialité et Assistance (sauvegarde chiffrable). La synchronisation iCloud (après 1.0.2) n'est pas annoncée.
-- **Calorvium 1.1.2** : 3 cartes. **Talistag 1.1.0** et **Buildfolio 0.2.0** : pages « pas encore disponible » mises à jour.
 - Icône SiteReport remplacée par la nouvelle (1.0.2).
 
 ## Mise à jour du 26/12/2026
 - WristWind Lab : publiée (badge App Store, section « Disponibles » des 4 accueils).
 - CivilSuite : aperçu vidéo et captures réelles 2.0.0 (remplacent l’ancienne vidéo).
-- ClimatStress : captures réelles Calorvium 1.1.2.
 - SiteReport 1.0.2 build 6 : synchronisation iCloud facultative (accueil, Confidentialité, Assistance, 4 langues).
+
+## Mise à jour du 01/01/2027
+- WristStress : nom, « A venir », icône et deux images conceptuelles (4 langues).
+- ClimatStress : contenu basé sur Calorvium 1.1.1 (cartes, confidentialité, assistance) ; captures retirées.
+- Talistag, OndeCSI, Portulan, CellProb : nouveautés ajoutées d’après les notes de version du dossier de développement.
