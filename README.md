@@ -118,3 +118,6 @@ Nouvelle app (jeu de tribunal familial, iPhone/iPad, iOS 26, interface FR et PT-
 
 ## Avocat du Dimanche : mise à jour du 01/01/2027
 Fiche, Confidentialité et Assistance alignées sur la version 0.0.1 (6 langues, Apple Vision Pro, captures de démonstration, dictée, jeu à proximité, traduction). Page « rejoindre » en 6 langues. Toujours « pas encore disponible ». Packs payants non mentionnés (produits non créés).
+
+## Vérification intégrale du 02/01/2027 (ClimatStress exclu, non modifié)
+Avocat du Dimanche, Confidentialité (4 langues) : section « Versions de test (TestFlight) » sur la mesure de performances avec accord (Cloudflare, 30 jours). Aucun autre changement.
